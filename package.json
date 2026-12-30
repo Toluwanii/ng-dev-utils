@@ -1,0 +1,20 @@
+{
+  "name": "ng-dev-utils",
+  "version": "0.1.0",
+  "description": "Practical open-source utilities for everyday developer work",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "utilities",
+    "helpers",
+    "currency",
+    "validation",
+    "nigeria",
+    "formatting"
+  ],
+  "author": "Toluwanii",
+  "license": "MIT"
+}
