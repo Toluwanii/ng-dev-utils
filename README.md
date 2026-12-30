@@ -19,3 +19,17 @@ Most developers end up rewriting the same small helpers repeatedly. This library
 
 ```bash
 npm install ng-dev-utils
+
+
+5. **Right after the Installation section**, paste this entire block:
+
+```markdown
+## Usage
+
+```js
+import { formatNaira, isValidEmail, formatNumber, capitalize } from 'ng-dev-utils';
+
+formatNaira(1500000);          // "₦1,500,000"
+isValidEmail("hello@example.com"); // true
+formatNumber(1234567);         // "1,234,567"
+capitalize("hello world");     // "Hello world"
